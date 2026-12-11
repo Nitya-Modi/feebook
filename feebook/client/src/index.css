@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-paper text-ink font-sans antialiased; }
+  h1, h2, h3 { @apply font-display; }
+}
+
+@layer components {
+  .card { @apply rounded-lg border border-ink/15 bg-[#fbf8f1]; }
+  .input { @apply w-full rounded-md border border-ink/20 bg-white px-3 py-2 text-sm outline-none focus:border-moss; }
+  .label { @apply mb-1 block text-xs font-medium uppercase tracking-wide text-ink/60; }
+  .btn { @apply inline-flex items-center justify-center rounded-md bg-moss px-3.5 py-2 text-sm font-medium text-white hover:bg-moss/90 disabled:opacity-50; }
+  .btn-quiet { @apply inline-flex items-center justify-center rounded-md border border-ink/20 px-3 py-1.5 text-sm font-medium hover:bg-ink/5; }
+  .num { font-variant-numeric: tabular-nums; }
+}
